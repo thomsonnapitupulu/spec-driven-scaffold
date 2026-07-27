@@ -4,6 +4,9 @@ A starting structure for spec-driven development with AI agents. The idea: human
 **intent and context** at the top, the backlog carries **intent (not detailed specs)**,
 and a detailed **spec is developed at the moment of work** and evolves as you build.
 
+I created this scaffold based on ideas from Yuval Yeret's article
+[Is Spec-Driven Development a Step Forward or Back for Product Development?](https://yuvalyeret.com/blog/is-spec-driven-development-a-step-forward-or-back-for-product-development/).
+
 ## How to use it
 
 1. **Make it a template.** Push this to GitHub and mark it as a *Template Repository*
